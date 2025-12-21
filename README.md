@@ -16,5 +16,3 @@
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kashgiannis34&show_icons=true&locale=en&layout=compact" alt="kashgiannis34" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kashgiannis34&" alt="kashgiannis34" /></p>
-
